@@ -1,0 +1,5 @@
+# GitHub Pages（Jekyll）の設定。
+# 更新する人向けのファイルを、公開サイト（ono-ayumu.com）に出さない。
+exclude:
+  - README.md
+  - site-src
